@@ -156,7 +156,7 @@ require Foundation from git
 -- (`SafeParetoImprovements/Game.lean`); paper-facing statements never name an EconCSLib
 -- internal directly.
 require EconCSLib from git
-  "https://github.com/gametheoryinlean/EconCSLib" @ "55229910db21f09a441df6c31f48420680359a4c"
+  "https://github.com/gametheoryinlean/EconCSLib" @ "7cf3a05abbad108bdda61e018444aa58995e47cc"
 
 -- Vendored subset of FormalizedFormalLogic/ProvabilityLogic @ 7ed4a427 (2026-07-27,
 -- the last upstream commit in CI lockstep with the Foundation pin above): the
